@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1598E8,100:0F172A&height=180&section=header&text=user@adit:~$&fontSize=42&fontColor=FFFFFF&fontAlignY=32&desc=web%20dev%20//%20game%20dev%20//%20late-night%20builder&descAlignY=52&descSize=14" width="100%" alt="header" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1598E8&center=true&vCenter=true&width=800&lines=just+vibin+in+the+terminal...+[%3E_%3C];Wuthering+Waves+gang+%2F%2F%2F;pixel+by+pixel,+i+build+worlds+%3C%2F%3E;html+my+type,+Alya+%26+Changli+husband+%3C3" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1598E8&center=true&vCenter=true&width=800&lines=just+vibin+in+the+terminal...+[%3E_%3C];Wuthering+Waves+gang+%2F%2F%2F;pixel+by+pixel,+i+build+worlds+%3C%2F%3E;" alt="Typing Animation" />
 </p>
 
 <p align="center">
@@ -30,34 +30,6 @@ let adit = Dev {
     watching: "romance anime (filler = skipped)",
 };
 ```
-
-<table>
-  <tr>
-    <td width="34" align="center">🎓</td>
-    <td><b>Learning</b></td>
-    <td>studying theories, debugging realities</td>
-  </tr>
-  <tr>
-    <td width="34" align="center">🌊</td>
-    <td><b>Gaming</b></td>
-    <td>Wuthering Waves addict (Changli &amp; Alya = wife material fr)</td>
-  </tr>
-  <tr>
-    <td width="34" align="center">🌸</td>
-    <td><b>Watching</b></td>
-    <td>romance anime &gt; everything else (I skip filler like it's my job)</td>
-  </tr>
-  <tr>
-    <td width="34" align="center">🔧</td>
-    <td><b>Building</b></td>
-    <td>random stuff from late-night thoughts</td>
-  </tr>
-  <tr>
-    <td width="34" align="center">⚡</td>
-    <td><b>Vibing</b></td>
-    <td>sometimes a web dev, sometimes a game dev, always vibin'</td>
-  </tr>
-</table>
 
 ## 💬 Quote Of The Day
 
