@@ -1,121 +1,23 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1598E8,100:0F172A&height=180&section=header&text=user@adit:~$&fontSize=42&fontColor=FFFFFF&fontAlignY=32&desc=web%20dev%20//%20game%20dev%20//%20late-night%20builder&descAlignY=52&descSize=14" width="100%" alt="header" />
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1598E8&center=true&vCenter=true&width=800&lines=just+vibin+in+the+terminal...+[%3E_%3C];Wuthering+Waves+gang+%2F%2F%2F;pixel+by+pixel,+i+build+worlds+%3C%2F%3E;" alt="Typing Animation" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m adit"></picture>
 
-<p align="center">
-  <a href="https://github.com/rillToMe?tab=followers"><img src="https://img.shields.io/github/followers/rillToMe?style=for-the-badge&color=1598E8&labelColor=0F172A&logo=github&logoColor=white" alt="Followers" /></a>
-  <a href="https://github.com/rillToMe?tab=repositories"><img src="https://img.shields.io/github/stars/rillToMe?style=for-the-badge&color=1598E8&labelColor=0F172A&logo=github&logoColor=white" alt="Stars" /></a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="24.560%" alt=""></picture><a href="https://discord.com/users/880387714896244787"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="16.552%" alt="discord"></picture></a><a href="https://www.tiktok.com/@goodvibes_music28"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="15.488%" alt="tiktok"></picture></a><a href="https://instagram.com/rill_lyrics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="18.836%" alt="instagram"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="24.560%" alt=""></picture>
 
-## 🧠 About Me
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-```rust
-struct Dev<'a> {
-    roles:    [&'a str; 3],
-    studying: &'a str,
-    doing:    &'a str,
-    playing:  &'a str,
-    waifu:    [&'a str; 2],
-    watching: &'a str,
-}
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-let adit = Dev {
-    roles:    ["web dev", "game dev", "late-night tinkerer"],
-    studying: "theories",
-    doing:    "debugging realities",
-    playing:  "Wuthering Waves",
-    waifu:    ["Changli", "Alya"],
-    watching: "romance anime (filler = skipped)",
-};
-```
+<a href="https://github.com/rillToMe/ditdev_rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ditdev-rag-dark.svg"><img src="assets/project-ditdev-rag-light.svg" width="49%" alt="ditdev_rag"></picture></a>&nbsp;<a href="https://github.com/rillToMe/ditdev_fe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ditdev-fe-dark.svg"><img src="assets/project-ditdev-fe-light.svg" width="49%" alt="ditdev_fe"></picture></a>
 
-## 💬 Quote Of The Day
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
-> *"Code can crash, servers can go down… but somehow, thinking about her always compiles just right."* 💭💻❤️
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
-## ⚒️ Tech Stack
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-<table align="center">
-  <tr>
-    <td align="center"><b>Web</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="38" height="38" alt="TypeScript" />&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="38" height="38" alt="JavaScript" />&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="38" height="38" alt="React" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Systems &amp; AI</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" width="38" height="38" alt="Rust" style="background-color: white; border-radius: 5px; padding: 2px;" />&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="38" height="38" alt="Python" />&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="38" height="38" alt="PyTorch" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Game &amp; 3D</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" width="38" height="38" alt="Unity" />&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="38" height="38" alt="C#" />&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" width="38" height="38" alt="Blender" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>Tools</b></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="38" height="38" alt="VS Code" />&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" width="38" height="38" alt="Visual Studio" />&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="38" height="38" alt="Git" />
-    </td>
-  </tr>
-</table>
+<a href="https://ditdev.kyuzenstudio.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="Portofolio"></picture></a>&nbsp;&nbsp;<a href="https://github.com/rillToMe?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
 
-## 📈 GitHub Stats
+<a href="https://metawka.github.io/expressive-profile/?from=rillToMe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
-<p align="center">
-  <img src="https://github-readme-stats-rilltome.vercel.app/api?username=rillToMe&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="170" />
-  <img src="https://streak-stats.demolab.com/?user=rillToMe&theme=tokyonight&hide_border=true&cache_seconds=60&v=odfgseri" alt="GitHub Streak" height="170" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-rilltome.vercel.app/api/top-langs/?username=rillToMe&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=60&v=hdvvri&exclude_repo=kyu" alt="Most Used Languages" width="390" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rillToMe&theme=tokyonight" alt="GitHub Profile Summary" width="390" />
-</p>
-
-### 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=rillToMe&theme=gruvbox&row=1&no-bg=true&no-frame=true&margin-w=15" alt="Trophies" />
-</p>
-
-### 🐍 Contribution Eater
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rillToMe/rillToMe/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rillToMe/rillToMe/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/rillToMe/rillToMe/output/pacman-contribution-graph.svg" width="100%">
-</picture>
-
-
-## 📩 Connect With Me
-
-> *"Got a cool project idea or just want to talk about gacha pulls and dev life? My DMs are always open!"*
-
-<p align="center">
-  <a href="mailto:rahmataditya2817@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://www.linkedin.com/in/rahmat-aditya-932666319"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/rill_lyrics/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.tiktok.com/@goodvibes_music28"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
-  <a href="https://open.spotify.com/user/314vfo2okso4vlgost54q7iyayme"><img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" /></a>
-</p>
-
-
-<p align="center">
-  <img src="https://media.tenor.com/UiDT8lHRrjcAAAAj/alya-sometimes-hide-her-feelings-in-russian-alya-dance.gif" width="200" alt="Alya Dance" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://media.tenor.com/oVV-d5IUnY4AAAAi/changli-noted.gif" width="200" alt="Changli Noted" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1598E8,100:0F172A&height=120&section=footer" width="100%" alt="footer" />
+</div>

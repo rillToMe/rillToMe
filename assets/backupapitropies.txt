@@ -1,3 +1,0 @@
-- github-profile-trophy-one.vercel.app 
-
-- github-profile-trophy-ruddy.vercel.app

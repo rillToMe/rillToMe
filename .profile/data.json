@@ -1,0 +1,628 @@
+{
+ "key": "45a77c7c",
+ "stars": 14,
+ "contributions": 795,
+ "repos": 50,
+ "followers": 64,
+ "languages": [
+  [
+   "C#",
+   3920784
+  ],
+  [
+   "TypeScript",
+   2336574
+  ],
+  [
+   "Rust",
+   1499736
+  ],
+  [
+   "ShaderLab",
+   280485
+  ],
+  [
+   "CSS",
+   204175
+  ],
+  [
+   "Python",
+   196799
+  ],
+  [
+   "JavaScript",
+   108720
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 14,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 16
+ },
+ "pins": [
+  {
+   "name": "ditdev_rag",
+   "url": "https://github.com/rillToMe/ditdev_rag",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ditdev_fe",
+   "url": "https://github.com/rillToMe/ditdev_fe",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "local-ai-assistant",
+   "url": "https://github.com/rillToMe/local-ai-assistant",
+   "text": "🤖 Local AI Assistant powered by Ollama Flask backend + PySide6 UI. Fully offline chat with customizable persona , chat history ,  and UI themes .   🆕 Now includes chat memory (remembers last 8 messages),  a profile system for custom user info, and model selection from installed Ollama models.  Default is gemma3:4b, but future updates wil",
+   "fork": false,
+   "stars": 4,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ditdev_rag",
+   "url": "https://github.com/rillToMe/ditdev_rag",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ditdev_fe",
+   "url": "https://github.com/rillToMe/ditdev_fe",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Changli",
+   "url": "https://github.com/rillToMe/Changli",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Lumina",
+   "url": "https://github.com/rillToMe/Lumina",
+   "text": "A modern, lightweight 2D framework for Python built with ModernGL, GLFW, and CSS-like UI styling. Aims to be a beautiful, fast, and developer-friendly alternative to Pygame.",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "library",
+    "2d-engine",
+    "css-ui",
+    "framework",
+    "glfw",
+    "lumina",
+    "moderngl",
+    "opengl",
+    "pygame-alternative",
+    "python"
+   ]
+  },
+  {
+   "name": "CrypShare",
+   "url": "https://github.com/rillToMe/CrypShare",
+   "text": "CrypShare - secure LAN file transfer (Python + PowerShell). One-click launcher, HTTPS (mkcert/self-signed), QR link, auto file watcher, neon dark UI.",
+   "fork": false,
+   "stars": 1,
+   "language": "PowerShell",
+   "topics": [
+    "https",
+    "lan",
+    "local-network",
+    "mkcert",
+    "powershell",
+    "python",
+    "qr-code",
+    "static-server",
+    "tls",
+    "uploader"
+   ]
+  },
+  {
+   "name": "NewPorto",
+   "url": "https://github.com/rillToMe/NewPorto",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "rillToMe",
+   "url": "https://github.com/rillToMe/rillToMe",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "test_actions",
+   "url": "https://github.com/rillToMe/test_actions",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Object-Clasification-Ochreml",
+   "url": "https://github.com/rillToMe/Object-Clasification-Ochreml",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "run-deck",
+   "url": "https://github.com/rillToMe/run-deck",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Wallet",
+   "url": "https://github.com/rillToMe/Wallet",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Eclipse-Shader",
+   "url": "https://github.com/rillToMe/Eclipse-Shader",
+   "text": "A Minecraft Shader for Iris which is an edit of Chocapic13 V9 / Bliss",
+   "fork": true,
+   "stars": 0,
+   "language": "GLSL",
+   "topics": []
+  },
+  {
+   "name": "minimind",
+   "url": "https://github.com/rillToMe/minimind",
+   "text": "🧠 Train a 64M-parameter LLM from scratch in just 2h!",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "learn-cpp",
+   "url": "https://github.com/rillToMe/learn-cpp",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Tact",
+   "url": "https://github.com/rillToMe/Tact",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "simulation-black-hole",
+   "url": "https://github.com/rillToMe/simulation-black-hole",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "GLSL",
+   "topics": []
+  },
+  {
+   "name": "orbs",
+   "url": "https://github.com/rillToMe/orbs",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "RunaEngine",
+   "url": "https://github.com/rillToMe/RunaEngine",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "U-LAR-WEB-API",
+   "url": "https://github.com/rillToMe/U-LAR-WEB-API",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Museum-PDRI",
+   "url": "https://github.com/rillToMe/Museum-PDRI",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "ditdev_be",
+   "url": "https://github.com/rillToMe/ditdev_be",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "U-LAR",
+   "url": "https://github.com/rillToMe/U-LAR",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "fcc-intro-to-llms",
+   "url": "https://github.com/rillToMe/fcc-intro-to-llms",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Quest-Log",
+   "url": "https://github.com/rillToMe/Quest-Log",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Learn-Rust",
+   "url": "https://github.com/rillToMe/Learn-Rust",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Dyna-Wet",
+   "url": "https://github.com/rillToMe/Dyna-Wet",
+   "text": "Dyna-Wet is a simplified complete Dynamic game weather and environment system with realistic and stylized wet effects made for Unity",
+   "fork": true,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "Oxichat",
+   "url": "https://github.com/rillToMe/Oxichat",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Simulasi-Alat-Berat",
+   "url": "https://github.com/rillToMe/Simulasi-Alat-Berat",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "idpp",
+   "url": "https://github.com/rillToMe/idpp",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "github-profile-trophy",
+   "url": "https://github.com/rillToMe/github-profile-trophy",
+   "text": "🏆 Add dynamically generated GitHub Stat Trophies  on your readme",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "github-readme-streak-stats",
+   "url": "https://github.com/rillToMe/github-readme-streak-stats",
+   "text": "🔥 Stay motivated and show off your contribution streak! 🌟 Display your total contributions, current streak, and longest streak on your GitHub profile README",
+   "fork": true,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "github-readme-stats",
+   "url": "https://github.com/rillToMe/github-readme-stats",
+   "text": ":zap: Dynamically generated stats for your github readmes",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "PeakDrive",
+   "url": "https://github.com/rillToMe/PeakDrive",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Advanture-Hexa",
+   "url": "https://github.com/rillToMe/Advanture-Hexa",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Haxe",
+   "topics": []
+  },
+  {
+   "name": "HEHEHEHE",
+   "url": "https://github.com/rillToMe/HEHEHEHE",
+   "text": "A Repository of datamined asssets for games supported by HoyoToon",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "hub",
+   "url": "https://github.com/rillToMe/hub",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "ASP.NET-ServerManager",
+   "url": "https://github.com/rillToMe/ASP.NET-ServerManager",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "Atlas",
+   "url": "https://github.com/rillToMe/Atlas",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "api.consumet.org",
+   "url": "https://github.com/rillToMe/api.consumet.org",
+   "text": "A Modern Search Engine API for Anime, Movies/TVShows, Books, Light Novels, Manga, etc.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "apaan-nih-bjir",
+   "url": "https://github.com/rillToMe/apaan-nih-bjir",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "YT-Downloader",
+   "url": "https://github.com/rillToMe/YT-Downloader",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "pykitx",
+   "url": "https://github.com/rillToMe/pykitx",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "U-Museum-PDRI",
+   "url": "https://github.com/rillToMe/U-Museum-PDRI",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Main-Portofolio",
+   "url": "https://github.com/rillToMe/Main-Portofolio",
+   "text": "Test",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Veldora",
+   "url": "https://github.com/rillToMe/Veldora",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Tugas-Sejarah-Timeline-Kemerdekaan-Indonesia",
+   "url": "https://github.com/rillToMe/Tugas-Sejarah-Timeline-Kemerdekaan-Indonesia",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Java-Project",
+   "url": "https://github.com/rillToMe/Java-Project",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Body_Tracking",
+   "url": "https://github.com/rillToMe/Body_Tracking",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "belajar_java2-Rahmat-Aditya-",
+   "url": "https://github.com/rillToMe/belajar_java2-Rahmat-Aditya-",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  }
+ ]
+}
