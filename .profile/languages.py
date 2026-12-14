@@ -26,11 +26,14 @@ for node in source.iter():
 if len(languages) != 6 or not 99 <= sum(value for _, value in languages) <= 101:
     raise ValueError("Language API did not return six valid language percentages")
 
-for theme in ("dark", "light"):
+palettes = {
+    "dark": ("#a78bfa", "#60a5fa", "#e6a17c", "#4dd4b0", "#f084c4", "#facc55"),
+    "light": ("#7044cc", "#2167ba", "#b34d21", "#007c65", "#b52778", "#936400"),
+}
+for theme, colors in palettes.items():
     asset = Path(f"assets/stats-{theme}.svg")
     svg = asset.read_text(encoding="utf-8")
     foreground = re.search(r'<text[^>]*fill="([^"]+)"', svg).group(1)
-    primary = re.search(r'<path[^>]*fill="([^"]+)"', svg).group(1)
     old_chart = re.search(r'<g id="language-chart">|<text[^>]*y="322(?:\.0)?"', svg)
     prefix = svg[:old_chart.start()] if old_chart else svg.removesuffix('</svg>')
     prefix = re.sub(r'height="\d+"', 'height="426"', prefix, count=1)
@@ -41,12 +44,12 @@ for theme in ("dark", "light"):
     x = 28
     for index, (name, value) in enumerate(languages):
         width = 764 * value / total
-        opacity = 1 - index * 0.12
-        parts.append(f'<rect x="{x:.2f}" y="334" width="{width:.2f}" height="14" rx="7" fill="{primary}" opacity="{opacity:.2f}"/>')
+        color = colors[index]
+        parts.append(f'<rect x="{x:.2f}" y="334" width="{width:.2f}" height="14" rx="7" fill="{color}"/>')
         x += width + 4
         lx = 28 + index % 3 * 262
         ly = 367 + index // 3 * 26
-        parts.append(f'<circle cx="{lx + 5}" cy="{ly}" r="5" fill="{primary}" opacity="{opacity:.2f}"/><text x="{lx + 15}" y="{ly + 5}" fill="{foreground}" style="font-size:14px;font-weight:500;">{escape(name)} {value:.2f}%</text>')
+        parts.append(f'<circle cx="{lx + 5}" cy="{ly}" r="5" fill="{color}"/><text x="{lx + 15}" y="{ly + 5}" fill="{foreground}" style="font-size:14px;font-weight:500;">{escape(name)} {value:.2f}%</text>')
     asset.write_text(prefix + ''.join(parts) + '</g></svg>', encoding="utf-8")
 
 path = Path("README.md")
