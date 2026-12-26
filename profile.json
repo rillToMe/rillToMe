@@ -23,7 +23,7 @@
     "name": "adit",
     "subtitle": "I build interfaces and small useful tools.",
     "typing": true,
-    "avatarShape": "soft",
+    "avatarShape": "pill",
     "chips": [
       {
         "icon": "location_on",
@@ -31,7 +31,7 @@
       },
       {
         "icon": "code",
-        "label": "TypeScript · Python"
+        "label": "TypeScript - .NET"
       }
     ]
   },
@@ -123,7 +123,7 @@
     "calendar": "Last 21 days",
     "weekdays": "SMTWTFS",
     "languages": "Languages across my repositories",
-    "showLanguages": false
+    "showLanguages": true
   },
   "streak": {
     "title": "Streak",
