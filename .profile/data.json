@@ -1,7 +1,7 @@
 {
- "key": "e75ea522",
- "stars": 14,
- "contributions": 830,
+ "key": "cfd08426",
+ "stars": 15,
+ "contributions": 835,
  "repos": 51,
  "followers": 64,
  "languages": [
@@ -15,7 +15,7 @@
   ],
   [
    "Rust",
-   1557879
+   1698869
   ],
   [
    "Goose",
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 7,
     "day": 26,
     "today": true
    }
@@ -191,21 +191,21 @@
    "topics": []
   },
   {
+   "name": "Changli",
+   "url": "https://github.com/rillToMe/Changli",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "Rust",
+   "topics": []
+  },
+  {
    "name": "ditdev_fe",
    "url": "https://github.com/rillToMe/ditdev_fe",
    "text": "",
    "fork": false,
    "stars": 2,
    "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "Changli",
-   "url": "https://github.com/rillToMe/Changli",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "Rust",
    "topics": []
   },
   {
